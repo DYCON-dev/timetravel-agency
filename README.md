@@ -1,6 +1,10 @@
 # TimeTravel Agency — Webapp Interactive
 
+> 🎓 **Projet scolaire** — Projet Supervisé IA M1/M2 (Session 2 : Webapp & IA Agents). Agence de voyage temporel **fictive**, réalisée à des fins pédagogiques, sans usage commercial.
+
 > **Le temps est votre destination.**
+
+🌐 **Démo en ligne : https://timetravel-agency-snowy.vercel.app**
 
 Webapp immersive pour une agence de voyage temporel fictive, créée avec des outils d'IA générative dans le cadre du Projet Supervisé IA M1/M2 (Session 2 : Webapp & IA Agents).
 
